@@ -2,25 +2,44 @@
 
 Design tattoos that actually fit your body — not just your imagination.
 
-## 🔥 What it does
-- Generate unique tattoo ideas using AI
-- Explore styles like fine line, realism, traditional
-- Place tattoos on your body with a flexible 3D preview tool
+## 🔥 What is this?
+
+AI Tattoo Generator is a web-based tool that helps you:
+
+- Generate tattoo ideas using AI
+- Explore styles like fine line, realism, traditional, and blackwork
+- Manually place tattoos on your body with a flexible 3D preview system
+
+👉 Try it: https://inkdaddy.ai
+
+---
 
 ## 🧠 Why this exists
-Scrolling Pinterest for hours isn't the move.  
-Most tattoo ideas look good on screen, but not on your skin.
 
-This tool helps you see what actually works — before it's permanent.
+Most tattoo ideas look good on Pinterest — but not on your skin.
 
-## 🚀 Try it
-👉 https://inkdaddy.ai
+This tool helps you test placement, size, and style before getting inked.
 
-## 🛠 Features
-- AI tattoo generator
-- Flexible 3D placement preview (manual, not AR)
-- Style customization
-- Tattoo inspiration library
+---
+
+## ⚙️ Key Features
+
+- AI-powered tattoo idea generator  
+- Manual 3D tattoo placement (not AR)  
+- Style customization  
+- Tattoo inspiration library  
+
+---
+
+## 🌐 Website
+
+https://inkdaddy.ai
+
+---
+
+## 📌 Keywords
+
+AI tattoo generator, tattoo design tool, tattoo preview, tattoo placement simulator, tattoo ideas generator
 
 ---
 
